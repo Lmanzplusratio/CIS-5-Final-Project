@@ -84,7 +84,7 @@ This is an interactive app style bank program. There is a menu that has 3 option
 
 Record a short video in which you show your editor or Codespaces, scroll through your source code, and run the program. Host the video on Google Drive or YouTube, and set the sharing permissions so that the instructor can view it. Paste the link in the space below.
 
-**Demo video link:** _add your link here_
+**Demo video link:** _[LINK](https://youtu.be/4FbhlZec0SA)_
 
 ## Submission
 
