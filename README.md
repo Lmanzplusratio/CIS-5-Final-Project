@@ -51,29 +51,33 @@ In Visual Studio on Windows, open the `.cpp` file and use **Local Windows Debugg
 
 ## README Write-Up
 
-In this README, add a short explanation written in your own words. State what your program does, which course topics it uses, and paste a sample run from a session you actually completed.
-
-The sample session below is only an illustration of format. Your program will differ.
+SAMPLE SESSION 
 
 ```
-Name: Ada Lee
-Score: 91.5
-Name: Ben
-Score: 78
-Name: Cy
-Score: 64.25
-
-Name      Score
-Ada Lee    91.5
-Ben        78.0
-Cy         64.2
-Wrote report.txt
+- TRAIL 1 -
+1) Balance 2) Recent Transactions 3) Quit
+Choice: 1
+Balance: 1314
+- TRIAL 2 -
+1) Balance 2) Recent Transactions 3) Quit
+Choice: 2
+Last transactions:
+   1       9
+   2      94
+   3      44
+   4      99
+   5      68
+- TRIAL 3 -
+1) Balance 2) Recent Transactions 3) Quit
+Choice: 3
+Thank you for banking with Capital Two. Goodbye!
 ```
 
 Example write-up:
 
 ```
-This program reads three names and scores, prints a table that lines up, and writes the same table to a file. setw and left/right set the columns. A struct holds each row. A pointer is used to update a count. I used getline so a name can have a space.
+This is an interactive app style bank program. There is a menu that has 3 options. A balance checker that money gets added to each execution at the starting balance. A recent transaction option that gives a dropdown of random generated charges to the account, using setsw to set the columns for the table. A reference and pointer is used to update the balance and read the history of the array.
+
 ```
 
 ## Demo Video
