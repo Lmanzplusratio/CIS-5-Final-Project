@@ -76,7 +76,7 @@ Thank you for banking with Capital Two. Goodbye!
 Example write-up:
 
 ```
-This is an interactive app style bank program. There is a menu that has 3 options. A balance checker that money gets added to each execution at the starting balance. A recent transaction option that gives a dropdown of random generated charges to the account, using setsw to set the columns for the table. A reference and pointer is used to update the balance and read the history of the array.
+This is an interactive app style bank program. There is a menu that has 3 options. A balance checker that money gets added to each execution at the starting balance. A recent transaction option that gives a dropdown of random generated charges to the account and setsw is used to set the columns for the table. A reference and pointer is used to update the balance and read the history of the array.
 
 ```
 
