@@ -1,0 +1,5 @@
+Emberkit  Spark    18  advantage
+Mossbit   Tackle    7  neutral
+Emberkit  Tackle    6  neutral
+Mossbit   Tackle    5  neutral
+Emberkit  Spark    16  advantage
